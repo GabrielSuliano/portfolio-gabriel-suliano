@@ -64,3 +64,11 @@ Abra `http://127.0.0.1:8000/`. Contato aciona serviços externos, sem backend de
 ## Estado e evolução
 
 `check` verifica sintaxe, sem cobertura comportamental. Os testes de navegador de outubro acima são histórico, não repetidos nesta revisão. Prioridades: testes de filtros/modal/teclado e sincronização de descrições/links com os projetos. Não há licença versionada.
+
+## Projetos e clientes apresentados
+
+O portfólio reúne oito estudos de caso: DropBy Viagens e Turismo, JConde 3D, Plantel Listas, DevFlow Studio, Rame Seishin Jutsu, EcoPonto, Central de Gestão e Escola Sustentável. Gerenciador de Projetos e Sistema Atlas aparecem como demonstrações técnicas adicionais, com links para implementação e testes.
+
+DropBy e JConde têm capturas reais das páginas publicadas e estudos de caso com contexto, contribuição, tecnologias e entrega realizada. O filtro Clientes mostra esses dois trabalhos. O total da galeria e da navegação é calculado a partir do catálogo, evitando contagens desatualizadas.
+
+Links de código são exibidos somente para repositórios públicos. Não há métricas comerciais ou depoimentos atribuídos aos clientes neste portfólio. Capturas e conteúdo devem ser revisados quando os sites forem atualizados.

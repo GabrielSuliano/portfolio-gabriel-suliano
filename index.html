@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f2eb">
-  <meta name="description" content="Gabriel Suliano, desenvolvedor back-end e full stack. Node.js, PHP, JavaScript, TypeScript, APIs REST, SQL, MySQL, autenticação e integrações. Conheça os projetos e a documentação técnica.">
+  <meta name="description" content="Gabriel Suliano, desenvolvedor back-end e full stack. Node.js, PHP, JavaScript, TypeScript, APIs REST, SQL, MySQL, autenticação e integrações. Conheça os projetos, a documentação técnica e trabalhos para DropBy e JConde 3D.">
   <meta property="og:title" content="Gabriel Suliano — Desenvolvedor Back-end e Full Stack">
-  <meta property="og:description" content="Da interface à arquitetura. Software com propósito, projetos reais e atenção aos detalhes.">
+  <meta property="og:description" content="Sites para DropBy e JConde 3D, aplicações full stack e projetos com APIs, dados e documentação técnica.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:image" content="https://portfolio-gabriel-suliano.vercel.app/assets/devflow.jpg">
@@ -22,7 +22,7 @@
   <header class="header wrap">
     <a class="brand" href="#inicio" aria-label="Gabriel Suliano, início">gs<span>↗</span></a>
     <nav aria-label="Navegação principal">
-      <a href="#projetos">Projetos <span>06</span></a><a href="#sobre">Sobre</a><a class="nav-contact" href="https://wa.me/5521997303653" target="_blank" rel="noopener noreferrer" aria-label="Vamos conversar pelo WhatsApp">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <a href="#projetos">Projetos <span id="nav-project-count">08</span></a><a href="#sobre">Sobre</a><a class="nav-contact" href="https://wa.me/5521997303653" target="_blank" rel="noopener noreferrer" aria-label="Vamos conversar pelo WhatsApp">Vamos conversar <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
   <main id="conteudo">
@@ -30,15 +30,26 @@
       <div class="hero-top"><p class="eyebrow"><span class="dot"></span> DESENVOLVEDOR BACK-END & FULL STACK</p><span class="micro hero-edition">PORTFÓLIO / 2026</span></div>
       <div class="hero-grid">
         <div><h1>Gabriel<br><span>Suliano.</span><i aria-hidden="true">✳</i></h1></div>
-        <div class="hero-aside"><span class="micro">DA IDEIA À EXPERIÊNCIA.</span><h2>Eu conecto código,<br>design e propósito.</h2><p>Desenvolvo aplicações web, APIs REST e integrações com Node.js, PHP, JavaScript, TypeScript e SQL. Meus projetos mostram back-end, interfaces, bancos de dados e decisões técnicas documentadas.</p><a href="#projetos" class="button dark">Explore meu trabalho <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-aside"><span class="micro">DA IDEIA À EXPERIÊNCIA.</span><h2>Eu conecto código,<br>design e propósito.</h2><p>Desenvolvo aplicações web, APIs REST e integrações com Node.js, PHP, JavaScript, TypeScript e SQL. De sites para clientes a aplicações com back-end, cada projeto conecta uma necessidade real a uma entrega documentada.</p><a href="#projetos" class="button dark">Explore meu trabalho <span aria-hidden="true">↓</span></a></div>
       </div>
       <div class="hero-bottom"><span>INTERFACES · BACKEND · IA</span><p>Uma seleção de projetos que mostram<br>como penso, construo e evoluo.</p><a href="https://github.com/GabrielSuliano" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
     </section>
+    <section class="client-strip wrap" aria-labelledby="clientes-titulo">
+      <div><p class="eyebrow" id="clientes-titulo">PROJETOS PARA CLIENTES</p><p>Presença digital com contexto, propósito e entrega.</p></div>
+      <div class="client-links"><a href="#projeto-dropby">DropBy <span>Viagens e Turismo</span></a><a href="#projeto-jconde">JConde 3D <span>Impressão personalizada</span></a></div>
+    </section>
     <section id="projetos" class="work-section wrap">
-      <div class="section-heading"><div><p class="eyebrow">01 / TRABALHOS SELECIONADOS</p><h2>Do conceito<br>ao <em>código.</em></h2></div><p>Produtos, experimentos e soluções reais.<br>Explore o contexto de cada projeto.</p></div>
-      <div class="filter-row"><div class="filters" role="group" aria-label="Filtrar projetos"><button class="active" data-filter="todos" aria-pressed="true">Todos <sup>6</sup></button><button data-filter="sistemas" aria-pressed="false">Sistemas</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="mobile" aria-pressed="false">Mobile</button></div><span class="micro" id="project-count" aria-live="polite">06 PROJETOS</span></div>
+      <div class="section-heading"><div><p class="eyebrow">01 / TRABALHOS SELECIONADOS</p><h2>Do conceito<br>ao <em>código.</em></h2></div><p>Trabalhos para clientes, produtos autorais<br>e projetos com aplicação prática.</p></div>
+      <div class="filter-row"><div class="filters" role="group" aria-label="Filtrar projetos"><button class="active" data-filter="todos" aria-pressed="true">Todos <sup id="project-total">8</sup></button><button data-filter="clientes" aria-pressed="false">Clientes</button><button data-filter="sistemas" aria-pressed="false">Sistemas</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="mobile" aria-pressed="false">Mobile</button></div><span class="micro" id="project-count" aria-live="polite">08 PROJETOS</span></div>
       <div id="projects" class="projects"></div>
-      <noscript><p>Veja os projetos no <a href="https://github.com/GabrielSuliano">GitHub de Gabriel Suliano</a>. Ative o JavaScript para explorar as telas e os detalhes neste portfólio.</p></noscript>
+      <noscript><p>Veja os projetos no <a href="https://github.com/GabrielSuliano">GitHub de Gabriel Suliano</a>. Visite também os sites publicados da <a href="https://www.dropbytur.com.br/">DropBy Viagens e Turismo</a> e da <a href="https://jconde-3d.vercel.app/">JConde 3D</a>. Ative o JavaScript para explorar as telas e os detalhes neste portfólio.</p></noscript>
+      <div class="technical-projects" aria-labelledby="tecnicos-titulo">
+        <div class="technical-heading"><h3 id="tecnicos-titulo">Mais código, dados e integração.</h3><p>Demonstrações técnicas com implementação e testes públicos.</p></div>
+        <div class="technical-grid">
+          <article><span class="project-category">API · PHP / MYSQL</span><h4>Gerenciador de Projetos</h4><p>CRUD de projetos e contatos, buscas com PDO, autenticação administrativa e testes de integração HTTP/MySQL no GitHub Actions.</p><a href="https://github.com/GabrielSuliano/Gerenciador--De--Projetos" target="_blank" rel="noopener noreferrer">Ver código e documentação</a></article>
+          <article><span class="project-category">CRM · PHP / MYSQL</span><h4>Sistema Atlas</h4><p>Clientes, oportunidades e atividades em um modelo relacional. API protegida e testes automatizados de acesso e operações.</p><a href="https://github.com/GabrielSuliano/Sistema-Atlas" target="_blank" rel="noopener noreferrer">Ver código e documentação</a></article>
+        </div>
+      </div>
       <p class="capture-note"><span aria-hidden="true">◎</span> Interfaces reais, capturadas nos próprios projetos. Contexto e autoria nos detalhes.</p>
     </section>
     <section id="sobre" class="about-section">
@@ -46,7 +57,7 @@
         <div><p class="eyebrow">02 / QUEM CONSTRÓI</p><h2>Curiosidade<br>como ponto<br>de <em>partida.</em></h2><div class="signature" aria-hidden="true">Gabriel Suliano <span>↗</span></div></div>
         <div class="about-text">
           <h3>Meu trabalho começa com uma pergunta: como isso pode funcionar melhor?</h3>
-          <p>Sou Gabriel Suliano, engenheiro de software e desenvolvedor full stack. Meu portfólio reúne plataformas de estudo, ferramentas de criação com IA, sistemas de relacionamento e experiências educativas.</p>
+          <p>Sou Gabriel Suliano, desenvolvedor back-end e full stack. Meu trabalho reúne sites para clientes como DropBy e JConde 3D, plataformas de estudo, aplicações com IA e sistemas com APIs e bancos de dados.</p>
           <p>Atuo no front-end e no back-end, com atenção à integração com APIs, segurança e infraestrutura. Também trabalho com automação com IA, análise de dados, Power BI e gerenciamento de projetos, conectando a construção do software à organização e à compreensão das informações.</p>
           <div class="skills">
             <div><span class="micro">FRONT-END</span><p>React · Angular · Ionic<br>TypeScript · JavaScript · HTML · CSS</p></div>

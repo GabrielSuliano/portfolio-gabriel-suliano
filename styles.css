@@ -15,3 +15,14 @@
 .floating-contact-arrow{font-size:21px;line-height:1;margin-left:6px}
 body:has(dialog[open]) .floating-contact{visibility:hidden}
 @media(max-width:760px){body{padding-bottom:88px}.floating-contact{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));min-height:48px;padding:12px 14px;font-size:12px;gap:8px}.floating-contact-label{max-width:68px;line-height:1.2;text-align:center}.floating-contact-arrow{font-size:18px;margin-left:0}}
+
+/* Clientes e evidências técnicas */
+.client-strip{display:flex;justify-content:space-between;gap:40px;align-items:center;padding:35px 0 40px;border-bottom:1px solid var(--line)}
+.client-strip .eyebrow{font-size:13px;margin:0 0 8px}.client-strip p:last-child{font-size:16px;color:var(--muted);margin:0}
+.client-links{display:flex;gap:44px;flex-wrap:wrap}.client-links a{font-size:26px;letter-spacing:-.8px;font-weight:600}.client-links a span{display:block;font-size:14px;letter-spacing:0;color:var(--muted);font-weight:400;margin-top:4px}.client-links a:hover{color:var(--orange)}
+.project[data-id=dropby] .project-visual{background:#dce0ea}.project[data-id=jconde] .project-visual{background:#28232a}
+.project[data-id=jconde] .visual-index{color:#eee}.project-info p{font-size:16px}.project-category{font-size:12px}.tags span{font-size:12px}.project>.detail-button{font-size:14px}
+.filters button{font-size:14px}.filter-row{gap:15px}.filters{row-gap:8px}.project{scroll-margin-top:30px}
+.technical-projects{margin-top:72px;border-top:1px solid var(--line);padding-top:32px}.technical-heading{display:flex;justify-content:space-between;gap:25px;align-items:baseline}.technical-heading h3{font-size:28px;letter-spacing:-1px;margin:0}.technical-heading p{font-size:16px;color:var(--muted);max-width:360px;margin:0}.technical-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:30px}.technical-grid article{border-top:1px solid var(--line);padding:26px 0}.technical-grid h4{font-size:24px;margin:0 0 12px;letter-spacing:-.5px}.technical-grid p{font-size:16px;color:var(--muted);line-height:1.7}.technical-grid a{display:inline-block;font-size:14px;border-bottom:1px solid var(--ink);padding-bottom:5px}.technical-grid a:hover{color:var(--orange);border-color:var(--orange)}
+.dialog-columns p,.dialog-columns li{font-size:16px}.dialog-links a{font-size:14px}.dialog-columns h3{font-size:16px}.dialog-note{font-size:14px!important}
+@media(max-width:760px){.client-strip{align-items:flex-start;flex-direction:column;gap:24px;padding:25px 0 30px}.client-links{gap:24px}.client-links a{font-size:24px}.client-links a span{font-size:13px}.filter-row{align-items:flex-start}.filters button{padding:10px 12px}.project-info p{font-size:16px}.technical-heading{flex-direction:column;gap:12px}.technical-grid{grid-template-columns:1fr;gap:10px}.technical-projects{margin-top:45px}.technical-heading h3{font-size:25px}}

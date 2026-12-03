@@ -50,13 +50,13 @@ const projects = [
   {
     id: 'rame', title: 'Rame Seishin Jutsu', category: 'Presença digital · Site institucional', filter: 'web',
     image: 'rame.jpg', alt: 'Página inicial real do site Rame Seishin Jutsu publicado na Vercel',
-    summary: 'Um site institucional para apresentar a arte marcial, seus fundamentos e mestres. Estruturei as páginas em HTML, CSS e JavaScript, com identidade visual marcada por imagens e uma navegação direta entre os conteúdos.',
-    stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+    summary: 'Aplicação institucional full stack com API Node.js/Express, arquitetura MVC, painel administrativo e integração com Supabase. Reúne publicação de eventos e fotos, autenticação e controle de acesso.',
+    stack: ['Node.js', 'Express', 'Supabase', 'JavaScript', 'MVC'],
     context: 'Uma presença digital para apresentar a arte marcial, seus fundamentos, história, mestres e formas de contato.',
-    solution: 'Estruturei o site em páginas HTML com estilos compartilhados e JavaScript por área. A composição visual dá destaque às imagens e à navegação, com um processo simples de build e publicação estática na Vercel.',
-    features: ['Página de apresentação e navegação por temas.', 'Páginas de história, fundamentos, mestres e contato.', 'Build estático para publicação na Vercel.'],
+    solution: 'Desenvolvi o site e o backend Node.js/Express organizado em MVC, com autenticação administrativa, controle de acesso, gerenciamento de eventos e fotos e persistência no Supabase. O frontend publicado consome a API e mantém a navegação institucional.',
+    features: ['Site institucional responsivo.', 'API REST com organização MVC.', 'Painel administrativo, autenticação e permissões.', 'Eventos, fotos e integração com Supabase.'],
     note: 'Captura real da versão publicada. O portfólio apresenta o trabalho de desenvolvimento do site; as informações históricas pertencem ao conteúdo do próprio projeto.',
-    authorship: 'Desenvolvimento web: Gabriel Suliano.',
+    authorship: 'Desenvolvimento full stack: Gabriel Suliano.',
     links: [{ label: 'Visitar site', url: 'https://rame-seishin-jutsu.vercel.app/' }, { label: 'Ver código', url: 'https://github.com/GabrielSuliano/Rame-Seishin-Jutsu' }]
   },
   {

@@ -292,6 +292,10 @@ document.querySelectorAll('[data-filter]').forEach(button => button.addEventList
   document.getElementById('project-count').textContent = `${String(count).padStart(2, '0')} ${count === 1 ? 'PROJETO' : 'PROJETOS'}`;
 }));
 
+document.querySelectorAll('.client-links a').forEach(link => link.addEventListener('click', () => {
+  document.querySelector('[data-filter="clientes"]').click();
+}));
+
 const dialog = document.getElementById('project-dialog');
 let lastTrigger;
 document.querySelectorAll('[data-project]').forEach(button => button.addEventListener('click', () => {
